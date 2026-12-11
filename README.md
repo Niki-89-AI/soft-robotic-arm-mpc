@@ -39,6 +39,7 @@ See the full derivation, identification methodology, and results tables in the [
 | [`report/RAS556_Final_Report.pdf`](report/RAS556_Final_Report.pdf) | Final IEEE-format project report: problem statement, literature review, system identification (M2/M3), MPC derivation, NDOSMC comparison controller, full results tables, and lessons learned. |
 | [`presentation/RAS556_Final_Presentation.pptx`](presentation/RAS556_Final_Presentation.pptx) | Final project presentation slides. |
 | [`notebook/Soft_robotic_arm_Final_Group5.ipynb`](notebook/Soft_robotic_arm_Final_Group5.ipynb) | Submission notebook: system identification, the final MPC (M3) controller, the NDOSMC comparison controller, and the evaluation/comparison code against the template PID. Built on the course-provided template and the [`soft-robotic-arm`](https://pypi.org/project/soft-robotic-arm/) MuJoCo simulation package. |
+| [`media/soft_arm_pd_tracking.mp4`](media/soft_arm_pd_tracking.mp4) | Simulation video of the template PD baseline controller tracking a reference trajectory. |
 
 ## Running the notebook
 
